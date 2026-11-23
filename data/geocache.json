@@ -1251,6 +1251,11 @@
 "lat": 53.90168,
 "lon": 10.807
 },
+"23570 travemünde (lübeck)|de": {
+"country": "DE",
+"lat": 53.94583,
+"lon": 10.87736
+},
 "23626 ratekau|de": {
 "country": "DE",
 "lat": 53.94722,
@@ -1615,6 +1620,11 @@
 "country": "DE",
 "lat": 54.27484,
 "lon": 9.71409
+},
+"24791 alt duvenstedt|de": {
+"country": "DE",
+"lat": 54.3567,
+"lon": 9.63291
 },
 "24796 bredenbek|de": {
 "country": "DE",
@@ -2161,6 +2171,11 @@
 "lat": 53.32676,
 "lon": 7.73285
 },
+"26721 emden|de": {
+"country": "DE",
+"lat": 53.38322,
+"lon": 7.20694
+},
 "26723 emden|": {
 "country": "DE",
 "lat": 53.35853,
@@ -2275,6 +2290,11 @@
 "country": "DE",
 "lat": 52.95011,
 "lon": 9.02109
+},
+"27327 martfeld|de": {
+"country": "DE",
+"lat": 52.88457,
+"lon": 9.0446
 },
 "27327 schwarme|de": {
 "country": "DE",
@@ -2631,6 +2651,11 @@
 "lat": 53.12645,
 "lon": 9.80371
 },
+"3014 bern|": {
+"country": "CH",
+"lat": 46.96356,
+"lon": 7.45946
+},
 "30159 hannover|": {
 "country": "DE",
 "lat": 52.37424,
@@ -2741,6 +2766,11 @@
 "lat": 52.32581,
 "lon": 9.48044
 },
+"30916 altwarmbüchen (isernhagen)|de": {
+"country": "DE",
+"lat": 52.4348,
+"lon": 9.84837
+},
 "30916 isernhagen|de": {
 "country": "DE",
 "lat": 52.45666,
@@ -2765,6 +2795,11 @@
 "country": "DE",
 "lat": 52.33776,
 "lon": 9.62573
+},
+"30966 hiddestorf|de": {
+"country": "DE",
+"lat": 52.28152,
+"lon": 9.70848
 },
 "30989 gehrden|": {
 "country": "DE",
@@ -4247,6 +4282,11 @@
 "country": "DE",
 "lat": 51.78023,
 "lon": 10.10863
+},
+"37603 holzminden|de": {
+"country": "DE",
+"lat": 51.78966,
+"lon": 9.49924
 },
 "37603 neuhaus im solling|de": {
 "country": "DE",
@@ -6725,6 +6765,11 @@
 "lat": 50.85418,
 "lon": 7.33083
 },
+"53859 niederkassel mondorf|de": {
+"country": "DE",
+"lat": 50.77599,
+"lon": 7.07168
+},
 "53881 euskirchen kirchheim|": {
 "country": "DE",
 "lat": 50.60517,
@@ -6799,6 +6844,11 @@
 "country": "DE",
 "lat": 49.80485,
 "lon": 6.67257
+},
+"54295 trier|de": {
+"country": "DE",
+"lat": 49.74636,
+"lon": 6.65531
 },
 "54296 trier|": {
 "country": "DE",
@@ -7724,6 +7774,11 @@
 "country": "DE",
 "lat": 50.4013,
 "lon": 7.25588
+},
+"56727 mayen|de": {
+"country": "DE",
+"lat": 50.32659,
+"lon": 7.19348
 },
 "56743 mendig|": {
 "country": "DE",
@@ -9114,6 +9169,11 @@
 "lat": 50.07172,
 "lon": 8.25912
 },
+"65191 wiesbaden|de": {
+"country": "DE",
+"lat": 50.09168,
+"lon": 8.27641
+},
 "65207 wiesbaden|de": {
 "country": "DE",
 "lat": 50.11036,
@@ -9313,6 +9373,11 @@
 "country": "DE",
 "lat": 50.15093,
 "lon": 8.43314
+},
+"6580 st. anton am arlberg|": {
+"country": "AT",
+"lat": 47.1289,
+"lon": 10.26637
 },
 "65812 bad soden-altenhain|": {
 "country": "DE",
@@ -9523,6 +9588,11 @@
 "country": "DE",
 "lat": 49.50809,
 "lon": 6.73189
+},
+"66679 losheim-mitlosheim|de": {
+"country": "DE",
+"lat": 49.53313,
+"lon": 6.77719
 },
 "66687 wadern|de": {
 "country": "DE",
@@ -10144,6 +10214,11 @@
 "country": "DE",
 "lat": 49.09044,
 "lon": 9.46329
+},
+"71546 aspach|de": {
+"country": "DE",
+"lat": 48.98993,
+"lon": 9.39018
 },
 "71549 auenwald|de": {
 "country": "DE",
@@ -11005,6 +11080,11 @@
 "lat": 48.97515,
 "lon": 8.40509
 },
+"76227 karlsruhe|de": {
+"country": "DE",
+"lat": 48.99188,
+"lon": 8.46959
+},
 "76228 hohenwettersbach|": {
 "country": "DE",
 "lat": 48.96632,
@@ -11231,6 +11311,16 @@
 "lat": 48.07676,
 "lon": 8.36063
 },
+"78467 konstanz|de": {
+"country": "DE",
+"lat": 47.69032,
+"lon": 9.1477
+},
+"78479 reichenau|de": {
+"country": "DE",
+"lat": 47.68954,
+"lon": 9.05429
+},
 "78532 tuttlingen|": {
 "country": "DE",
 "lat": 47.98443,
@@ -11290,6 +11380,16 @@
 "country": "DE",
 "lat": 48.29267,
 "lon": 8.47498
+},
+"79117 freiburg|de": {
+"country": "DE",
+"lat": 47.96741,
+"lon": 7.90117
+},
+"79194 heuweiler|de": {
+"country": "DE",
+"lat": 48.05475,
+"lon": 7.90561
 },
 "79206 breisach am rhein|": {
 "country": "DE",
@@ -11530,6 +11630,11 @@
 "country": "DE",
 "lat": 47.45463,
 "lon": 11.00681
+},
+"83022 rosenheim|de": {
+"country": "DE",
+"lat": 47.85492,
+"lon": 12.12922
 },
 "83064 raubling|": {
 "country": "DE",
@@ -12011,6 +12116,11 @@
 "lat": 47.74085,
 "lon": 10.33985
 },
+"87439 kempten|de": {
+"country": "DE",
+"lat": 47.74299,
+"lon": 10.27904
+},
 "87466 oy-mittelberg|": {
 "country": "DE",
 "lat": 47.64164,
@@ -12071,6 +12181,11 @@
 "lat": 47.6925,
 "lon": 9.80617
 },
+"88250 weingarten|de": {
+"country": "DE",
+"lat": 47.80778,
+"lon": 9.63789
+},
 "88267 vogt|de": {
 "country": "DE",
 "lat": 47.78226,
@@ -12130,6 +12245,11 @@
 "country": "DE",
 "lat": 48.08284,
 "lon": 9.61059
+},
+"88430 rot an der rot|de": {
+"country": "DE",
+"lat": 47.99146,
+"lon": 10.00316
 },
 "88447 birkenhard|de": {
 "country": "DE",
@@ -12310,6 +12430,11 @@
 "country": "DE",
 "lat": 49.24329,
 "lon": 11.23694
+},
+"90596 schwanstetten|de": {
+"country": "DE",
+"lat": 49.30466,
+"lon": 11.13666
 },
 "90768 fürth|de": {
 "country": "DE",
@@ -12651,6 +12776,11 @@
 "lat": 49.45078,
 "lon": 11.84547
 },
+"92265 edelsfeld|de": {
+"country": "DE",
+"lat": 49.58271,
+"lon": 11.71142
+},
 "92268 etzelwang|": {
 "country": "DE",
 "lat": 49.52642,
@@ -12870,6 +13000,11 @@
 "country": "DE",
 "lat": 48.55546,
 "lon": 12.82161
+},
+"94469 deggendorf|de": {
+"country": "DE",
+"lat": 48.83736,
+"lon": 12.97532
 },
 "94579 zenting|": {
 "country": "DE",
@@ -13181,6 +13316,11 @@
 "lat": 49.96993,
 "lon": 9.74391
 },
+"97900 külsheim|de": {
+"country": "DE",
+"lat": 49.67295,
+"lon": 9.50738
+},
 "97959 assamstadt|de": {
 "country": "DE",
 "lat": 49.42935,
@@ -13205,6 +13345,11 @@
 "country": "DE",
 "lat": 50.57575,
 "lon": 10.72293
+},
+"98574 schmalkalden|de": {
+"country": "DE",
+"lat": 50.71345,
+"lon": 10.42858
 },
 "98597 breitungen/werra|": {
 "country": "DE",
