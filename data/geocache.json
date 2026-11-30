@@ -84,6 +84,11 @@
 "lat": 51.50543,
 "lon": 14.63818
 },
+"03046 cottbus|de": {
+"country": "DE",
+"lat": 51.75885,
+"lon": 14.31089
+},
 "03050 cottbus|de": {
 "country": "DE",
 "lat": 51.732,
@@ -746,6 +751,21 @@
 "lat": 52.4141,
 "lon": 13.86594
 },
+"15566 schöneiche bei berlin|de": {
+"country": "DE",
+"lat": 52.47917,
+"lon": 13.70571
+},
+"15712 senzig|de": {
+"country": "DE",
+"lat": 52.29383,
+"lon": 13.69965
+},
+"15741 bestensee|de": {
+"country": "DE",
+"lat": 52.22946,
+"lon": 13.6432
+},
 "15749 krummensee (mittenwalde)|": {
 "country": "DE",
 "lat": 52.24871,
@@ -861,15 +881,40 @@
 "lat": 53.15448,
 "lon": 12.49025
 },
+"17033 neubrandenburg|de": {
+"country": "DE",
+"lat": 53.53266,
+"lon": 13.22539
+},
 "1705 freital-weißig|": {
 "country": "DE",
 "lat": 51.00164,
 "lon": 13.61184
 },
+"17192 waren (müritz)|de": {
+"country": "DE",
+"lat": 53.5218,
+"lon": 12.68056
+},
 "17279 lychen|de": {
 "country": "DE",
 "lat": 53.21549,
 "lon": 13.32565
+},
+"17373 ueckermünde|de": {
+"country": "DE",
+"lat": 53.73104,
+"lon": 14.04911
+},
+"17509 lubmin|de": {
+"country": "DE",
+"lat": 54.08853,
+"lon": 13.62107
+},
+"18055 rostock|de": {
+"country": "DE",
+"lat": 54.08351,
+"lon": 12.16593
 },
 "18057 rostock|": {
 "country": "DE",
@@ -890,6 +935,46 @@
 "country": "DE",
 "lat": 54.24212,
 "lon": 12.23454
+},
+"18273 güstrow|de": {
+"country": "DE",
+"lat": 53.79121,
+"lon": 12.2046
+},
+"18374 zingst|de": {
+"country": "DE",
+"lat": 54.44046,
+"lon": 12.70829
+},
+"18375 wieck a. darß|de": {
+"country": "DE",
+"lat": 54.41002,
+"lon": 12.58279
+},
+"18442 steinhagen|de": {
+"country": "DE",
+"lat": 53.84364,
+"lon": 11.92924
+},
+"18586 baabe|de": {
+"country": "DE",
+"lat": 54.36312,
+"lon": 13.70525
+},
+"19053 schwerin|de": {
+"country": "DE",
+"lat": 53.62577,
+"lon": 11.40651
+},
+"19243 wittenburg|de": {
+"country": "DE",
+"lat": 53.51773,
+"lon": 11.07587
+},
+"19288 ludwigslust|de": {
+"country": "DE",
+"lat": 53.33276,
+"lon": 11.41607
 },
 "19336 bad wilsnack|": {
 "country": "DE",
@@ -2516,6 +2601,11 @@
 "lat": 53.09546,
 "lon": 8.81087
 },
+"28325 bremen|de": {
+"country": "DE",
+"lat": 53.0688,
+"lon": 8.9497
+},
 "28816 fahrenhorst (stuhr)|": {
 "country": "DE",
 "lat": 52.95262,
@@ -3121,6 +3211,11 @@
 "country": "DE",
 "lat": 52.22372,
 "lon": 8.95205
+},
+"32469 petershagen|de": {
+"country": "DE",
+"lat": 52.39997,
+"lon": 8.99714
 },
 "32545 bad oeynhausen|": {
 "country": "DE",
@@ -4073,6 +4168,11 @@
 "lat": 50.56006,
 "lon": 9.63009
 },
+"36124 eichenzell|de": {
+"country": "DE",
+"lat": 50.46973,
+"lon": 9.71769
+},
 "36199 rotenburg a. d. fulda|": {
 "country": "DE",
 "lat": 51.01812,
@@ -4528,6 +4628,12 @@
 "lat": 51.78152,
 "lon": 10.92255
 },
+"39025|de": null,
+"39104 magdeburg|de": {
+"country": "DE",
+"lat": 52.11873,
+"lon": 11.63651
+},
 "39112 magdeburg|de": {
 "country": "DE",
 "lat": 52.1106,
@@ -4597,6 +4703,16 @@
 "country": "DE",
 "lat": 51.83859,
 "lon": 11.58367
+},
+"39517 demker (tangerhütte)|de": {
+"country": "DE",
+"lat": 52.5076,
+"lon": 11.85322
+},
+"39590 tangermünde|de": {
+"country": "DE",
+"lat": 52.54111,
+"lon": 11.94537
 },
 "39638 letzlingen|de": {
 "country": "DE",
@@ -5819,6 +5935,11 @@
 "lat": 52.14478,
 "lon": 7.36933
 },
+"48607 ochtrup|de": {
+"country": "DE",
+"lat": 52.21328,
+"lon": 7.18249
+},
 "48653 coesfeld|": {
 "country": "DE",
 "lat": 51.94589,
@@ -6564,6 +6685,11 @@
 "country": "DE",
 "lat": 50.82831,
 "lon": 6.26944
+},
+"52349 düren|de": {
+"country": "DE",
+"lat": 50.80068,
+"lon": 6.47102
 },
 "52382 niederzier-hambach|": {
 "country": "DE",
@@ -9469,6 +9595,11 @@
 "lat": 49.27482,
 "lon": 7.03012
 },
+"66265 heusweiler|de": {
+"country": "DE",
+"lat": 49.34436,
+"lon": 6.948
+},
 "66287 göttelborn|de": {
 "country": "DE",
 "lat": 49.34458,
@@ -9799,6 +9930,11 @@
 "country": "DE",
 "lat": 49.38324,
 "lon": 8.37109
+},
+"67269 grünstadt|de": {
+"country": "DE",
+"lat": 49.56625,
+"lon": 8.16115
 },
 "67292 kirchheimbolanden|": {
 "country": "DE",
@@ -10605,6 +10741,11 @@
 "lat": 48.8988,
 "lon": 10.25177
 },
+"73479 ellwangen|de": {
+"country": "DE",
+"lat": 48.96398,
+"lon": 10.18115
+},
 "73525 schwäbisch gmünd|": {
 "country": "DE",
 "lat": 48.79553,
@@ -10689,6 +10830,11 @@
 "country": "DE",
 "lat": 49.13952,
 "lon": 9.21615
+},
+"74177 bad friedrichshall|de": {
+"country": "DE",
+"lat": 49.24001,
+"lon": 9.21792
 },
 "74182 sülzbach (obersulm)|de": {
 "country": "DE",
@@ -11045,6 +11191,11 @@
 "lat": 48.88865,
 "lon": 8.87342
 },
+"76131 karlsruhe|de": {
+"country": "DE",
+"lat": 49.03944,
+"lon": 8.42218
+},
 "76135 karlsruhe|": {
 "country": "DE",
 "lat": 48.9924,
@@ -11180,6 +11331,11 @@
 "lat": 49.0553,
 "lon": 8.53616
 },
+"76470 ötigheim|de": {
+"country": "DE",
+"lat": 48.88651,
+"lon": 8.23921
+},
 "76571 gaggenau|de": {
 "country": "DE",
 "lat": 48.81753,
@@ -11194,6 +11350,11 @@
 "country": "DE",
 "lat": 49.2134,
 "lon": 8.64257
+},
+"76689 karlsdorf-neuthard|de": {
+"country": "DE",
+"lat": 49.13532,
+"lon": 8.53044
 },
 "76698 ubstadt-weiher|": {
 "country": "DE",
@@ -11486,6 +11647,11 @@
 "lat": 47.85412,
 "lon": 7.63197
 },
+"79539 lörrach|de": {
+"country": "DE",
+"lat": 47.61649,
+"lon": 7.65796
+},
 "79618 rheinfelden|": {
 "country": "DE",
 "lat": 47.56059,
@@ -11646,6 +11812,11 @@
 "lat": 47.78479,
 "lon": 12.08591
 },
+"83098 brannenburg|de": {
+"country": "DE",
+"lat": 47.72894,
+"lon": 12.0699
+},
 "83229 aschau im chiemgau|": {
 "country": "DE",
 "lat": 47.74347,
@@ -11725,6 +11896,11 @@
 "country": "DE",
 "lat": 48.52818,
 "lon": 12.09036
+},
+"84061 ergoldsbach|de": {
+"country": "DE",
+"lat": 48.69087,
+"lon": 12.21422
 },
 "84130 dingolfing|": {
 "country": "DE",
@@ -11815,6 +11991,11 @@
 "country": "DE",
 "lat": 48.81365,
 "lon": 11.36401
+},
+"85123 karlskron|de": {
+"country": "DE",
+"lat": 48.6683,
+"lon": 11.39954
 },
 "85229 markt indersdorf|de": {
 "country": "DE",
@@ -13275,6 +13456,11 @@
 "country": "DE",
 "lat": 50.03513,
 "lon": 10.20868
+},
+"97437 haßfurt|de": {
+"country": "DE",
+"lat": 50.04624,
+"lon": 10.50699
 },
 "97440 werneck|de": {
 "country": "DE",
