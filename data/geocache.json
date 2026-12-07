@@ -64,6 +64,11 @@
 "lat": 50.904,
 "lon": 14.77614
 },
+"02797 oybin|de": {
+"country": "DE",
+"lat": 50.84044,
+"lon": 14.75205
+},
 "02826 görlitz|": {
 "country": "DE",
 "lat": 51.14679,
@@ -760,6 +765,11 @@
 "country": "DE",
 "lat": 52.29383,
 "lon": 13.69965
+},
+"15738 zeuthen|de": {
+"country": "DE",
+"lat": 52.34538,
+"lon": 13.61271
 },
 "15741 bestensee|de": {
 "country": "DE",
@@ -2031,6 +2041,11 @@
 "lat": 54.87833,
 "lon": 8.35457
 },
+"26125 oldenburg, sportanlage|de": {
+"country": "DE",
+"lat": 53.11529,
+"lon": 8.25027
+},
 "26131 oldenburg (oldb)|": {
 "country": "DE",
 "lat": 53.12231,
@@ -2310,6 +2325,11 @@
 "country": "DE",
 "lat": 53.1352,
 "lon": 7.23871
+},
+"26835 hesel|de": {
+"country": "DE",
+"lat": 53.30472,
+"lon": 7.60683
 },
 "26844 jemgum|de": {
 "country": "DE",
@@ -3973,6 +3993,11 @@
 "lat": 51.01192,
 "lon": 9.04987
 },
+"35216 breidenstein|de": {
+"country": "DE",
+"lat": 50.9132,
+"lon": 8.46129
+},
 "35260 stadtallendorf|de": {
 "country": "DE",
 "lat": 50.83203,
@@ -4447,6 +4472,11 @@
 "country": "DE",
 "lat": 52.26952,
 "lon": 10.81229
+},
+"38226 salzgitter|de": {
+"country": "DE",
+"lat": 52.15985,
+"lon": 10.32997
 },
 "38259 salzgitter-bad|de": {
 "country": "DE",
@@ -5800,6 +5830,11 @@
 "lat": 51.76162,
 "lon": 7.79498
 },
+"48346 ostbevern|de": {
+"country": "DE",
+"lat": 52.05388,
+"lon": 7.83275
+},
 "48351 everswinkel|": {
 "country": "DE",
 "lat": 51.92408,
@@ -5864,6 +5899,11 @@
 "country": "DE",
 "lat": 52.29591,
 "lon": 7.10861
+},
+"48477 hörstel-riesenbeck|de": {
+"country": "DE",
+"lat": 52.25747,
+"lon": 7.6298
 },
 "48477 hörstel|": {
 "country": "DE",
@@ -8086,6 +8126,11 @@
 "lat": 50.77726,
 "lon": 7.94875
 },
+"57572 niederfischbach|de": {
+"country": "DE",
+"lat": 50.8574,
+"lon": 7.86536
+},
 "57610 altenkirchen|": {
 "country": "DE",
 "lat": 50.68458,
@@ -9514,6 +9559,11 @@
 "country": "DE",
 "lat": 50.15836,
 "lon": 8.46796
+},
+"65812 bad soden-neuenhain|de": {
+"country": "DE",
+"lat": 50.15228,
+"lon": 8.48587
 },
 "65817 eppstein|": {
 "country": "DE",
@@ -10976,6 +11026,11 @@
 "lat": 49.107,
 "lon": 9.90512
 },
+"74545 michelfeld|de": {
+"country": "DE",
+"lat": 49.11537,
+"lon": 9.64668
+},
 "74564 crailsheim|de": {
 "country": "DE",
 "lat": 49.13145,
@@ -11100,6 +11155,11 @@
 "country": "DE",
 "lat": 49.02092,
 "lon": 8.60177
+},
+"75179 pforzheim|de": {
+"country": "DE",
+"lat": 48.89951,
+"lon": 8.65445
 },
 "75181 pforzheim|": {
 "country": "DE",
@@ -11421,6 +11481,16 @@
 "lat": 48.50439,
 "lon": 7.93884
 },
+"77736 zell am harmersbach|de": {
+"country": "DE",
+"lat": 48.34359,
+"lon": 8.08284
+},
+"77815 bühl|de": {
+"country": "DE",
+"lat": 48.70166,
+"lon": 8.13504
+},
 "77855 großweier (achern)|": {
 "country": "DE",
 "lat": 48.65918,
@@ -11471,6 +11541,11 @@
 "country": "DE",
 "lat": 48.07676,
 "lon": 8.36063
+},
+"78112 st. georgen|de": {
+"country": "DE",
+"lat": 48.12269,
+"lon": 8.32947
 },
 "78467 konstanz|de": {
 "country": "DE",
@@ -12087,6 +12162,11 @@
 "lat": 48.08279,
 "lon": 11.7066
 },
+"85646 anzing|de": {
+"country": "DE",
+"lat": 48.15314,
+"lon": 11.84772
+},
 "85737 ismaning|": {
 "country": "DE",
 "lat": 48.22424,
@@ -12096,6 +12176,11 @@
 "country": "DE",
 "lat": 48.24058,
 "lon": 11.70476
+},
+"85757 karlsfeld|de": {
+"country": "DE",
+"lat": 48.22948,
+"lon": 11.46258
 },
 "86152 augsburg|": {
 "country": "DE",
@@ -13107,6 +13192,11 @@
 "lat": 49.1605,
 "lon": 12.769
 },
+"93444 bad kötzting|de": {
+"country": "DE",
+"lat": 49.17034,
+"lon": 12.87902
+},
 "93462 lam|": {
 "country": "DE",
 "lat": 49.19641,
@@ -13221,6 +13311,11 @@
 "country": "DE",
 "lat": 50.12118,
 "lon": 11.43259
+},
+"95346 stadtsteinach|de": {
+"country": "DE",
+"lat": 50.17751,
+"lon": 11.51523
 },
 "95364 ludwigschorgast|": {
 "country": "DE",
@@ -13671,6 +13766,11 @@
 "country": "DE",
 "lat": 50.79036,
 "lon": 10.73511
+},
+"campus cafe münster|de": {
+"country": "DE",
+"lat": 51.97254,
+"lon": 7.59715
 },
 "fahrradkontor gmbh|de": null,
 "frankfurt|": {
