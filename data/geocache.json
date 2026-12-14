@@ -511,6 +511,11 @@
 "lat": 52.51691,
 "lon": 13.38736
 },
+"10178 berlin|de": {
+"country": "DE",
+"lat": 52.52128,
+"lon": 13.4098
+},
 "10319 berlin|": {
 "country": "DE",
 "lat": 52.49924,
@@ -535,6 +540,11 @@
 "country": "DE",
 "lat": 52.50886,
 "lon": 13.32735
+},
+"10965 berlin|de": {
+"country": "DE",
+"lat": 52.48576,
+"lon": 13.39439
 },
 "11111 n.n.|de": {
 "country": "DE",
@@ -645,6 +655,11 @@
 "country": "DE",
 "lat": 52.50193,
 "lon": 13.24474
+},
+"14059 berlin|de": {
+"country": "DE",
+"lat": 52.52054,
+"lon": 13.28791
 },
 "14169 berlin-zehlendorf|": {
 "country": "DE",
@@ -1030,6 +1045,11 @@
 "country": "DE",
 "lat": 53.48298,
 "lon": 10.22684
+},
+"21109 hamburg-wilhelmsburg|de": {
+"country": "DE",
+"lat": 53.49132,
+"lon": 10.02839
 },
 "21149 hamburg neugraben|": {
 "country": "DE",
@@ -1626,6 +1646,11 @@
 "lat": 54.61446,
 "lon": 9.81938
 },
+"24395 gelting|de": {
+"country": "DE",
+"lat": 54.74405,
+"lon": 9.89778
+},
 "24534 neumünster|": {
 "country": "DE",
 "lat": 54.07574,
@@ -1970,6 +1995,11 @@
 "country": "DE",
 "lat": 54.30799,
 "lon": 8.64816
+},
+"25849 pellworm|de": {
+"country": "DE",
+"lat": 54.51988,
+"lon": 8.64634
 },
 "25853 drelsdorf|": {
 "country": "DE",
@@ -3362,6 +3392,11 @@
 "lat": 51.71005,
 "lon": 8.75311
 },
+"33100 paderborn - neuenbeken|de": {
+"country": "DE",
+"lat": 51.74455,
+"lon": 8.85037
+},
 "33100 paderborn|": {
 "country": "DE",
 "lat": 51.72017,
@@ -4689,6 +4724,11 @@
 "lat": 52.01713,
 "lon": 11.73701
 },
+"39221 eickendorf|de": {
+"country": "DE",
+"lat": 51.9395,
+"lon": 11.6617
+},
 "39245 gommern|": {
 "country": "DE",
 "lat": 52.07396,
@@ -5384,6 +5424,11 @@
 "country": "DE",
 "lat": 51.52131,
 "lon": 6.96422
+},
+"462684 dorsten|": {
+"country": "DE",
+"lat": 51.66041,
+"lon": 6.96474
 },
 "46282 dorsten|": {
 "country": "DE",
@@ -7581,6 +7626,11 @@
 "lat": 49.83246,
 "lon": 8.04981
 },
+"55596 waldböckelheim|de": {
+"country": "DE",
+"lat": 49.8148,
+"lon": 7.71006
+},
 "55606 hahnenbach|": {
 "country": "DE",
 "lat": 49.81079,
@@ -9081,6 +9131,11 @@
 "country": "DE",
 "lat": 50.01615,
 "lon": 9.06516
+},
+"63808|de": {
+"country": "DE",
+"lat": 49.96182,
+"lon": 9.21003
 },
 "63814 mainaschaff|de": {
 "country": "DE",
@@ -10926,6 +10981,11 @@
 "lat": 49.32483,
 "lon": 9.35523
 },
+"74223 flein|de": {
+"country": "DE",
+"lat": 49.09963,
+"lon": 9.22626
+},
 "74226 nordheim (württemberg)|de": {
 "country": "DE",
 "lat": 49.11183,
@@ -11481,6 +11541,16 @@
 "lat": 48.50439,
 "lon": 7.93884
 },
+"77723 gengenbach|de": {
+"country": "DE",
+"lat": 48.40596,
+"lon": 8.0327
+},
+"77731 willstätt|de": {
+"country": "DE",
+"lat": 48.55104,
+"lon": 7.89562
+},
 "77736 zell am harmersbach|de": {
 "country": "DE",
 "lat": 48.34359,
@@ -11861,6 +11931,11 @@
 "country": "DE",
 "lat": 47.6803,
 "lon": 11.19921
+},
+"82467 garmisch-partenkirchen|de": {
+"country": "DE",
+"lat": 47.49805,
+"lon": 11.04327
 },
 "82491 grainau|": {
 "country": "DE",
@@ -12396,6 +12471,11 @@
 "country": "DE",
 "lat": 47.64858,
 "lon": 10.43915
+},
+"87471 durach|de": {
+"country": "DE",
+"lat": 47.69615,
+"lon": 10.38115
 },
 "87484 nesselwang|": {
 "country": "DE",
@@ -13793,6 +13873,7 @@
 "lat": 47.37085,
 "lon": 10.31193
 },
+"ortsteil aschendorf|de": null,
 "otto-fleck-schneise 4, 60528 frankfurt am main|de": {
 "country": "DE",
 "lat": 50.0684,
