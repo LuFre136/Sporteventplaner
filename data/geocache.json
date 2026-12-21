@@ -39,6 +39,11 @@
 "lat": 50.99787,
 "lon": 13.63558
 },
+"01824 königstein|de": {
+"country": "DE",
+"lat": 50.87918,
+"lon": 14.08172
+},
 "01896 pulsnitz|": {
 "country": "DE",
 "lat": 51.20273,
@@ -471,6 +476,11 @@
 "lat": 50.81365,
 "lon": 12.55614
 },
+"08485 lengenfeld|de": {
+"country": "DE",
+"lat": 50.58367,
+"lon": 12.37726
+},
 "09423 gelenau|": {
 "country": "DE",
 "lat": 50.71024,
@@ -741,6 +751,11 @@
 "lat": 52.31893,
 "lon": 12.85994
 },
+"14770 brandenburg an der havel|de": {
+"country": "DE",
+"lat": 52.40625,
+"lon": 12.51318
+},
 "14776 brandenburg an der havel|": {
 "country": "DE",
 "lat": 52.39393,
@@ -755,6 +770,11 @@
 "country": "DE",
 "lat": 52.08944,
 "lon": 13.15164
+},
+"15366 neuenhagen|de": {
+"country": "DE",
+"lat": 52.52082,
+"lon": 13.69998
 },
 "15518 rauen|de": {
 "country": "DE",
@@ -1011,6 +1031,11 @@
 "lat": 52.9524,
 "lon": 11.94917
 },
+"20095 hamburg|de": {
+"country": "DE",
+"lat": 53.55142,
+"lon": 10.00039
+},
 "20097 hamburg|de": {
 "country": "DE",
 "lat": 53.5466,
@@ -1141,6 +1166,11 @@
 "lat": 53.11252,
 "lon": 10.18647
 },
+"21409 embsen|de": {
+"country": "DE",
+"lat": 53.17742,
+"lon": 10.32995
+},
 "21423 pattensen (winsen)|": {
 "country": "DE",
 "lat": 53.31938,
@@ -1235,6 +1265,11 @@
 "country": "DE",
 "lat": 53.7241,
 "lon": 8.77931
+},
+"22041 hamburg|de": {
+"country": "DE",
+"lat": 53.57547,
+"lon": 10.07881
 },
 "22309 hamburg-bramfeld|": {
 "country": "DE",
@@ -1966,6 +2001,16 @@
 "lat": 54.15943,
 "lon": 8.8668
 },
+"25785 nordhastedt|de": {
+"country": "DE",
+"lat": 54.16893,
+"lon": 9.18065
+},
+"25795 weddingstedt|de": {
+"country": "DE",
+"lat": 54.24463,
+"lon": 9.0795
+},
 "25813 husum|": {
 "country": "DE",
 "lat": 54.48541,
@@ -2231,6 +2276,16 @@
 "lat": 53.58456,
 "lon": 7.75859
 },
+"26419 schortens|de": {
+"country": "DE",
+"lat": 53.54596,
+"lon": 7.96403
+},
+"26427 bensersiel|de": {
+"country": "DE",
+"lat": 53.67427,
+"lon": 7.57447
+},
 "26427 dunum|": {
 "country": "DE",
 "lat": 53.59747,
@@ -2266,6 +2321,16 @@
 "lat": 53.74616,
 "lon": 7.52866
 },
+"26474 spiekeroog|de": {
+"country": "DE",
+"lat": 53.77032,
+"lon": 7.73013
+},
+"26529 marienhafe|de": {
+"country": "DE",
+"lat": 53.51913,
+"lon": 7.27453
+},
 "26548 norderney|": {
 "country": "DE",
 "lat": 53.70561,
@@ -2275,6 +2340,11 @@
 "country": "DE",
 "lat": 53.71324,
 "lon": 7.23706
+},
+"26571 juist|de": {
+"country": "DE",
+"lat": 53.66772,
+"lon": 6.95354
 },
 "26605 aurich|": {
 "country": "DE",
@@ -2315,6 +2385,11 @@
 "country": "DE",
 "lat": 53.35853,
 "lon": 7.11577
+},
+"26736 greetsiel|de": {
+"country": "DE",
+"lat": 53.49998,
+"lon": 7.0907
 },
 "26757 borkum|": {
 "country": "DE",
@@ -2456,6 +2531,11 @@
 "lat": 53.10733,
 "lon": 9.25207
 },
+"27367 taaken|de": {
+"country": "DE",
+"lat": 53.15834,
+"lon": 9.20707
+},
 "27404 heeslingen|": {
 "country": "DE",
 "lat": 53.30875,
@@ -2465,6 +2545,11 @@
 "country": "DE",
 "lat": 53.30875,
 "lon": 9.33386
+},
+"27404 zeven|de": {
+"country": "DE",
+"lat": 53.28697,
+"lon": 9.28803
 },
 "27412 hepstedt|": {
 "country": "DE",
@@ -2485,6 +2570,11 @@
 "country": "DE",
 "lat": 53.19471,
 "lon": 9.08557
+},
+"27419 klein meckelsen|de": {
+"country": "DE",
+"lat": 53.304,
+"lon": 9.45141
 },
 "27432 alfstedt|": {
 "country": "DE",
@@ -2600,6 +2690,11 @@
 "country": "DE",
 "lat": 52.87972,
 "lon": 8.40352
+},
+"28100 bremen (niedersachsen)|de": {
+"country": "DE",
+"lat": 53.17666,
+"lon": 8.70603
 },
 "28195 bremen|": {
 "country": "DE",
@@ -2791,6 +2886,11 @@
 "lat": 53.12645,
 "lon": 9.80371
 },
+"29664 walsrode|de": {
+"country": "DE",
+"lat": 52.83181,
+"lon": 9.59973
+},
 "3014 bern|": {
 "country": "CH",
 "lat": 46.96356,
@@ -2826,6 +2926,11 @@
 "lat": 52.36408,
 "lon": 9.73335
 },
+"30173 hannover|de": {
+"country": "DE",
+"lat": 52.35751,
+"lon": 9.76247
+},
 "30455 hannover-badenstedt|": {
 "country": "DE",
 "lat": 52.36004,
@@ -2835,6 +2940,11 @@
 "country": "DE",
 "lat": 52.36004,
 "lon": 9.6661
+},
+"30457 hannover|de": {
+"country": "DE",
+"lat": 52.33017,
+"lon": 9.69063
 },
 "30457 mühlenberg (hannover)|": {
 "country": "DE",
@@ -2996,6 +3106,11 @@
 "lat": 52.09233,
 "lon": 9.94491
 },
+"31275 lehrte-hämelerwald|de": {
+"country": "DE",
+"lat": 52.35299,
+"lon": 10.11335
+},
 "31275 lehrte|": {
 "country": "DE",
 "lat": 52.37493,
@@ -3005,6 +3120,11 @@
 "country": "DE",
 "lat": 52.38137,
 "lon": 10.01858
+},
+"31311 uetze|de": {
+"country": "DE",
+"lat": 52.4604,
+"lon": 10.16958
 },
 "31319 sehnde|": {
 "country": "DE",
@@ -4378,6 +4498,11 @@
 "lat": 50.89842,
 "lon": 8.31988
 },
+"37154 northeim|de": {
+"country": "DE",
+"lat": 51.71673,
+"lon": 9.99599
+},
 "37170 bollensen|de": {
 "country": "DE",
 "lat": 51.65509,
@@ -4427,6 +4552,11 @@
 "country": "DE",
 "lat": 51.30124,
 "lon": 10.33444
+},
+"37412 herzberg am harz|de": {
+"country": "DE",
+"lat": 51.6441,
+"lon": 10.33802
 },
 "37581 bad gandersheim|": {
 "country": "DE",
@@ -4563,6 +4693,11 @@
 "lat": 52.07692,
 "lon": 10.8974
 },
+"38440 wolfsburg|de": {
+"country": "DE",
+"lat": 52.42564,
+"lon": 10.76778
+},
 "38442 fallersleben (wolfsburg)|": {
 "country": "DE",
 "lat": 52.41795,
@@ -4602,6 +4737,11 @@
 "country": "DE",
 "lat": 52.40819,
 "lon": 10.95072
+},
+"38464 groß twülpstedt|de": {
+"country": "DE",
+"lat": 52.36677,
+"lon": 10.91263
 },
 "38477 jembke|": {
 "country": "DE",
@@ -6130,6 +6270,11 @@
 "lat": 52.26815,
 "lon": 8.12264
 },
+"49090 osnabrück|de": {
+"country": "DE",
+"lat": 52.3107,
+"lon": 8.01968
+},
 "49124 georgsmarienhütte|": {
 "country": "DE",
 "lat": 52.2,
@@ -6159,6 +6304,11 @@
 "country": "DE",
 "lat": 52.5263,
 "lon": 8.23966
+},
+"49429 visbek|de": {
+"country": "DE",
+"lat": 52.83165,
+"lon": 8.31308
 },
 "49477 ibbenbüren|": {
 "country": "DE",
@@ -6205,6 +6355,11 @@
 "country": "DE",
 "lat": 52.73793,
 "lon": 7.75558
+},
+"49661 cloppenburg|de": {
+"country": "DE",
+"lat": 52.85635,
+"lon": 8.03662
 },
 "49681 garrel|de": {
 "country": "DE",
@@ -6340,6 +6495,11 @@
 "country": "DE",
 "lat": 50.82087,
 "lon": 6.88665
+},
+"50321 weilerswist|de": {
+"country": "DE",
+"lat": 50.75807,
+"lon": 6.84079
 },
 "50354 hürth|": {
 "country": "DE",
@@ -9122,6 +9282,11 @@
 "lat": 50.00653,
 "lon": 9.17559
 },
+"63796 kahl|de": {
+"country": "DE",
+"lat": 50.08556,
+"lon": 9.01315
+},
 "63801 kleinostheim|": {
 "country": "DE",
 "lat": 50.01202,
@@ -9137,6 +9302,11 @@
 "lat": 49.96182,
 "lon": 9.21003
 },
+"63811 stockstadt|de": {
+"country": "DE",
+"lat": 49.97489,
+"lon": 9.05063
+},
 "63814 mainaschaff|de": {
 "country": "DE",
 "lat": 49.99214,
@@ -9151,6 +9321,11 @@
 "country": "DE",
 "lat": 49.91515,
 "lon": 9.19055
+},
+"63906 erlenbach|de": {
+"country": "DE",
+"lat": 49.80693,
+"lon": 9.17663
 },
 "63920 großheubach|de": {
 "country": "DE",
@@ -9424,6 +9599,11 @@
 "country": "DE",
 "lat": 50.0116,
 "lon": 8.34706
+},
+"65366 geisenheim|de": {
+"country": "DE",
+"lat": 50.03246,
+"lon": 7.93927
 },
 "65375 oestrich-winkel|": {
 "country": "DE",
@@ -10270,6 +10450,11 @@
 "country": "DE",
 "lat": 49.59505,
 "lon": 8.64674
+},
+"69518|de": {
+"country": "DE",
+"lat": 49.53964,
+"lon": 8.78719
 },
 "70178 stuttgart|de": {
 "country": "DE",
@@ -11877,6 +12062,11 @@
 "lat": 48.20943,
 "lon": 11.34741
 },
+"82178 puchheim|de": {
+"country": "DE",
+"lat": 48.16109,
+"lon": 11.34624
+},
 "82205 gilching|de": {
 "country": "DE",
 "lat": 48.11136,
@@ -12037,6 +12227,11 @@
 "lat": 47.71674,
 "lon": 11.60986
 },
+"83727 schliersee|de": {
+"country": "DE",
+"lat": 47.68648,
+"lon": 11.87569
+},
 "84034 landshut|": {
 "country": "DE",
 "lat": 48.52818,
@@ -12132,6 +12327,11 @@
 "lat": 50.62005,
 "lon": 12.29927
 },
+"85049 ingolstadt|de": {
+"country": "DE",
+"lat": 48.76301,
+"lon": 11.34266
+},
 "85055 ingolstadt|de": {
 "country": "DE",
 "lat": 48.78676,
@@ -12146,6 +12346,11 @@
 "country": "DE",
 "lat": 48.6683,
 "lon": 11.39954
+},
+"85221 dachau|de": {
+"country": "DE",
+"lat": 48.26803,
+"lon": 11.44002
 },
 "85229 markt indersdorf|de": {
 "country": "DE",
@@ -12627,6 +12832,11 @@
 "lat": 48.22746,
 "lon": 9.44349
 },
+"88662 überlingen|de": {
+"country": "DE",
+"lat": 47.79696,
+"lon": 9.16138
+},
 "88690 uhldingen-mühlhofen|": {
 "country": "DE",
 "lat": 47.73489,
@@ -12766,6 +12976,11 @@
 "country": "DE",
 "lat": 49.39351,
 "lon": 11.38131
+},
+"90522 altenberg (oberasbach)|de": {
+"country": "DE",
+"lat": 49.43422,
+"lon": 10.97956
 },
 "90584 allersberg|": {
 "country": "DE",
@@ -13272,6 +13487,11 @@
 "lat": 49.1605,
 "lon": 12.769
 },
+"93437 furth im wald|de": {
+"country": "DE",
+"lat": 49.30895,
+"lon": 12.83499
+},
 "93444 bad kötzting|de": {
 "country": "DE",
 "lat": 49.17034,
@@ -13461,6 +13681,11 @@
 "country": "DE",
 "lat": 49.88121,
 "lon": 10.92897
+},
+"96052 bamberg|de": {
+"country": "DE",
+"lat": 49.91154,
+"lon": 10.89578
 },
 "96117 memmelsdorf|": {
 "country": "DE",
